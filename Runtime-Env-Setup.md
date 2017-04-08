@@ -25,5 +25,42 @@ Please follow the instructions on the [Install TensorFlow](https://www.tensorflo
       sudo pip install py4j
 ```
 
-## Development Env Configuration
+## Run the Sample Case
 ([Back to Main Page](https://github.com/interpss/DeepMachineLearning))
+
+* **Start InterPSS Power System Model Service**
+
+On Windows (or Linux) install and configure this [Deep Machine Learning Repository](https://github.com/interpss/DeepMachineLearning), then start the [AclfPyGateway](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/src/org/interpss/service/AclfPyGateway.java) InterPSS AclfNetwork model service. You should see the following output message, if the service is started and running:
+
+``` 
+Starting Py4J org.interpss.service.AclfPyGateway ...
+``` 
+
+* **Run TensorFlow ML Case**
+
+Copy the TensorFlow ML sample [loadflow.py](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/py/loadflow.py) to your Linux env and the run the python program. The input case is the IEEE 14-Bus Loadflow case (ieee14.ieee), which is located in the [testdata dir](https://github.com/interpss/DeepMachineLearning/tree/master/ipss.dml/testdata). You need to modify the following line in the python program (loadflow.py) to point to your file location. 
+
+```      
+filename = 'c:/temp/temp/ieee14.ieee'
+```      
+You show see the following output when running loadflow.py
+
+```      
+$ python3 loadflow.py
+c:/temp/temp/ieee14.ieee  loaded,  noBus: 14
+size:  28
+Optimization steps:  0
+...
+model solution mismatch:  dPmax :  0.04276(pu) at Bus : Bus4,     dQmax :  0.01365(pu) at Bus : Bus9
+```
+On the InterPSS Model service side, you should see the following output:
+
+``` 
+Starting Py4J org.interpss.service.AclfPyGateway ...
+c:/temp/temp/ieee14.ieee aclfNet case loaded
+Total system load: 2.19991 + j0.63356, factor: 0.7042506337165833
+Run Aclf  converged, dPmax :  0.0000(pu) at Bus : Bus9,     dQmax :  0.0000(pu) at Bus : Bus5
+Total system load: 3.09176 + j0.86548, factor: 1.3804057836532593
+Run Aclf  converged, dPmax :  0.00007(pu) at Bus : Bus9,     dQmax :  0.00004(pu) at Bus : Bus8
+...
+``` 
