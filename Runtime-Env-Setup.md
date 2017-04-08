@@ -22,7 +22,7 @@ Please follow the instructions on the [Install TensorFlow](https://www.tensorflo
 [Py4J](https://www.py4j.org) is used to bridge the communication between TensorFlow ML engine and InterPSS Power System Model service. Use the following command to install Py4J to your Python env on Linux:
 
 ```      
-      sudo pip install py4j
+sudo pip install py4j
 ```
 
 ## Run the Sample Case
