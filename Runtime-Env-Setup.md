@@ -47,11 +47,11 @@ You show see the following output when running loadflow.py
 
 ```      
 $ python3 loadflow.py
-c:/temp/temp/ieee14.ieee  loaded,  noBus: 14
-size:  28
-Optimization steps:  0
+c:/temp/temp/ieee14.ieee  loaded,  no of Buses: 14
+Training step:  0
+Training step:  1000
 ...
-model solution mismatch:  dPmax :  0.04276(pu) at Bus : Bus4,     dQmax :  0.01365(pu) at Bus : Bus9
+model output mismatch:  dPmax :  0.04276(pu) at Bus : Bus4,     dQmax :  0.01365(pu) at Bus : Bus9
 ```
 On the InterPSS Model service side, you should see the following output:
 
