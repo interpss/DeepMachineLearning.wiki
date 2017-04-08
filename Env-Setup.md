@@ -1,4 +1,4 @@
-[Back to Home Page](https://github.com/interpss/DeepMachineLearning)
+[Back to Main Page](https://github.com/interpss/DeepMachineLearning)
 
 ## Linux Installation
 
@@ -20,4 +20,4 @@
 
 ## Development Env Configuration
 
-[Back to Home Page](https://github.com/interpss/DeepMachineLearning)
+[Back to Main Page](https://github.com/interpss/DeepMachineLearning)
