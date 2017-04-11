@@ -15,7 +15,7 @@ The default TensorFlow programming language is Python. You can follow the instru
 
 * **TensorFlow Installation**
 
-Please follow the instructions on the [Install TensorFlow](https://www.tensorflow.org/install/install_linux) page to install TensorFlow. Using the Native Pip method (without GPU only) is recommended.
+Please follow the instructions on the [Install TensorFlow](https://www.tensorflow.org/install/install_linux) page to install TensorFlow. Using the Native Pip method (without GPU) is recommended.
 
 * **Py4J Installation**
 
