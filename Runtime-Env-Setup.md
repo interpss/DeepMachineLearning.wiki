@@ -38,7 +38,7 @@ Starting Py4J org.interpss.service.AclfPyGateway ...
 
 * **Run TensorFlow ML Case**
 
-Copy the TensorFlow ML sample [loadflow.py](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/py/loadflow.py) to your Linux env and the run the python program. The input case is the IEEE 14-Bus Loadflow case (ieee14.ieee), which is located in the [testdata dir](https://github.com/interpss/DeepMachineLearning/tree/master/ipss.dml/testdata). You need to modify the following line in the python program (loadflow.py) to point to your file location. 
+Copy the TensorFlow ML sample [predict_voltage.py](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/py/predict_voltage.py) to your Linux env and the run the python program. The input case is the IEEE 14-Bus Loadflow case (ieee14.ieee), which is located in the [testdata dir](https://github.com/interpss/DeepMachineLearning/tree/master/ipss.dml/testdata). You need to modify the following line in the python program (loadflow.py) to point to your file location. 
 
 ```      
 filename = 'c:/temp/temp/ieee14.ieee'
@@ -46,8 +46,8 @@ filename = 'c:/temp/temp/ieee14.ieee'
 You show see the following output when running loadflow.py
 
 ```      
-$ python3 loadflow.py
-c:/temp/temp/ieee14.ieee  loaded,  no of Buses: 14
+$ python3 predict_voltage.py
+c:/temp/temp/ieee14.ieee  loaded,  no of Buses, Branches: 14, 20
 Training step:  0
 Training step:  1000
 ...
