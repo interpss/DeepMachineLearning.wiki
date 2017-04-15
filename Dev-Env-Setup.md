@@ -22,4 +22,11 @@ pip3 install --upgrade py4j
 * **PyDev Installation on Eclipse**
 
 Start Eclipse, click Help->Install New Software and click the Add button.
+
 Name fill: **Pydev**, Location fill ：**http://pydev.org/updates**
+
+* **Python Interpreter Configuration**
+
+In the Eclipse menu bar, click Windows ->Preferences.In the dialog box, click pyDev->Interpreter - Python.Click on the New button to select the path of python.exe
+
+
