@@ -30,8 +30,8 @@ sudo pip install py4j
 
 * **Start InterPSS Power System Model Service**
 
-On Windows (or Linux) install and configure this [Deep Machine Learning Repository](https://github.com/interpss/DeepMachineLearning), then start the [AclfPyGateway].
-The ipss.dml project is depending on the ipss.lib project and ipss.lib.3rdPty project in the [InterPSS Common Repository](https://github.com/InterPSS-Project/ipss-common). These two projects should also be checked out to your local machine. (https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/src/org/interpss/service/AclfPyGateway.java) InterPSS AclfNetwork model service. You should see the following output message, if the service is started and running:
+On Windows (or Linux) install and configure this [Deep Machine Learning Repository](https://github.com/interpss/DeepMachineLearning).
+The ipss.dml project is depending on the ipss.lib project and ipss.lib.3rdPty project in the [InterPSS Common Repository](https://github.com/InterPSS-Project/ipss-common). These two projects should also be checked out to your local machine.  Then start the [AclfPyGateway](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/src/org/interpss/service/AclfPyGateway.java) InterPSS AclfNetwork model service. You should see the following output message, if the service is started and running:
 
 ``` 
 Starting Py4J org.interpss.service.AclfPyGateway ...
