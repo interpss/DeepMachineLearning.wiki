@@ -1,5 +1,1 @@
-[Back to Main Page](https://github.com/interpss/DeepMachineLearning)
-
-### Content
- * [Runtime Environment Setup](https://github.com/interpss/DeepMachineLearning/wiki/Runtime-Env-Setup)
- * [Development Environment Setup](https://github.com/interpss/DeepMachineLearning/wiki/Devlopment-Env-Setup)
+The purpose of this project is to explore application of Deep Machine Learning (ML) to power system analysis. Google's [TensorFlow](https://www.tensorflow.org/) is used as ML engine, while [InterPSS](www.interpss.org) is used to provide power system analysis/simulation model service: 1) to generate training data to train the neural network (NN) model; 2) provide service for checking model prediction accuracy.
