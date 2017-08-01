@@ -21,8 +21,7 @@ In the Eclipse menu bar, click Windows ->Preferences. In the dialog box, click p
 
 Please follow the instructions on the [Install TensorFlow](https://www.tensorflow.org/install/install_windows) page to install TensorFlow on Windows. Using the Native Pip method (without GPU) is recommended.
 
-```      
-   > python                                   // start python interpreter
+```                                
    >>> pip3 install --upgrade tensorflow      // install TenforFlow
 ```
 * **Py4J Installation**
