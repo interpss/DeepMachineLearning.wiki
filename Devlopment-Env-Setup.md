@@ -5,7 +5,7 @@ You can use any IDE for TensorFlow development. The following are steps to confi
 
 * **Python Installation**
 
-The default TensorFlow programming language is Python. You can follow the instructions on the [www.python.org](https://www.python.org/downloads/) page to download and install Python on your Windows env. Use the **web-based installer** version and default Python installation options. Finally, configure Windows System Environment Variable to add the path of Python(and Python\Scripts) to your Path. 
+The default TensorFlow programming language is Python. You can follow the instructions on the [www.python.org](https://www.python.org/downloads/) page to download and install Python on your Windows env. Use the **web-based installer** version and default Python installation options. Finally, configure Windows System Environment Variable to add the path of Python(and Python\Scripts for tools such as Pip) to your Path. 
 
 * **PyDev Installation on Eclipse**
 
