@@ -34,7 +34,8 @@ On Windows (or Linux) install and configure this [Deep Machine Learning Reposito
 The ipss.dml project is depending on the ipss.lib project and ipss.lib.3rdPty project in the [InterPSS Common Repository](https://github.com/InterPSS-Project/ipss-common). These two projects should also be checked out to your local machine through the following step: 
 ``` 
  1.From Eclipse, select File -­> import -> Git -> Projects from Git -> Clone URI.
- 2.Add URI https://github.com/InterPSS­Project/ipss­common.git;https://github.com/interpss/DeepMachineLearning.git
+ 2.Add URI as follow: https://github.com/InterPSS­Project/ipss­common.git;
+    https://github.com/interpss/DeepMachineLearning.git
  3.Add the uer name and the password that you have applied on GitHub
 ``` 
 Then start the [AclfPyGateway](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/src/org/interpss/service/AclfPyGateway.java) InterPSS AclfNetwork model service. You should see the following output message, if the service is started and running:
