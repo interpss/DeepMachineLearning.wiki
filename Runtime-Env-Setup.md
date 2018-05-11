@@ -1,7 +1,7 @@
 ## Installation and Configuration
 ([Back to Main Page](https://github.com/interpss/DeepMachineLearning))
 
-Although Google's TensorFlow could be run on different OS environments, we recommend to use a Linux environment to run TensorFlow deep machine learning engine.
+Although Google's TensorFlow could be run on different OS environments, we recommend using a Linux environment to run TensorFlow deep machine learning engine. A guide to installing TensorFLow on Windows can be found at: [人工智能课开发环境部署指南](http://270a3b6f.wiz03.com/share/s/0D2zJL0M2k8q2-NcAH2dkkxz3EhqsF2p-At42FX-nL3XsAdl)
 
 * **Set Bash on Ubuntu on Windows**
 
