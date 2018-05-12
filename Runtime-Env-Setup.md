@@ -68,7 +68,7 @@ The ipss.dml project is depending on the ipss.lib project and ipss.lib.3rdPty pr
 
  4.Select 'master' branch and then finish
 ``` 
-Then start the [AclfPyGateway](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/src/org/interpss/service/AclfPyGateway.java) InterPSS AclfNetwork model service. You should see the following output message, if the service is started and running:
+Then start the [AclfPyGateway](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/src/org/interpss/service/AclfPyGateway.java) InterPSS AclfNetwork model service. You should see the following output message if the service is started and running:
 
 ``` 
 Starting Py4J org.interpss.service.AclfPyGateway ...
@@ -76,7 +76,7 @@ Starting Py4J org.interpss.service.AclfPyGateway ...
 
 * **Run TensorFlow ML Case on Windows**
 
-(TODO)
+Make sure that your PyDev configuration is set correctly, and updated to point to the lasted Python installation. In Eclipse, right-click a Python sample file, for example, predict_voltage.py, and select Run As -> Python Run to run the ML sample cases.
 
 * **Run TensorFlow ML Case on Unix**
 
