@@ -1,7 +1,7 @@
-## Installation and Configuration
-([Back to Main Page](https://github.com/interpss/DeepMachineLearning))
+## Windows
 
-### Windows
+### Installation and Configuration
+
 A guide to installing TensorFLow on Windows can be found at: [人工智能课开发环境部署指南](http://270a3b6f.wiz03.com/share/s/0D2zJL0M2k8q2-NcAH2dkkxz3EhqsF2p-At42FX-nL3XsAdl)
 
 Windows TensorFlow安装主要步骤总结：
@@ -27,32 +27,7 @@ Download and install the 64-bit version from www.python.org. Also, you may need 
        pip3 install --upgrade py4j
 ``` 
 
-### Unix
-
-* **Set Bash on Ubuntu on Windows**
-
-If you already have a Linux environment installed, skip this step. 
-
-If you are a Windows 10 user, the simplest way to get a Linux env running is to install Bach on Ubuntu on Windows. Please follow the [**Set Bash on Ubuntu on Windows**](https://msdn.microsoft.com/en-us/commandline/wsl/about#) page to do the installation and configuration. 
-
-* **Python Installation**
-
-The default TensorFlow programming language is Python. You can follow the instructions on the [Install TensorFlow](https://www.tensorflow.org/install/install_linux) page to install Python3.  
-
-* **TensorFlow Installation**
-
-Please follow the instructions on the [Install TensorFlow](https://www.tensorflow.org/install/install_linux) page to install TensorFlow. Using the Native Pip method (without GPU) is recommended.
-
-* **Py4J Installation**
-
-[Py4J](https://www.py4j.org) is used to bridge the communication between TensorFlow ML engine and InterPSS Power System Model service. Use the following command to install Py4J to your Python env on Linux:
-
-```      
-sudo pip install py4j
-```
-
-## Run the Sample Case
-([Back to Main Page](https://github.com/interpss/DeepMachineLearning))
+### Run the Sample Case
 
 * **Start InterPSS Power System Model Service**
 
@@ -77,6 +52,46 @@ Starting Py4J org.interpss.service.AclfPyGateway ...
 * **Run TensorFlow ML Case on Windows**
 
 Make sure that your PyDev configuration is set correctly, and updated to point to the lasted Python installation. In Eclipse, right-click a Python sample file, for example, predict_voltage.py, and select Run As -> Python Run to run the ML sample cases.
+
+
+
+
+
+
+
+
+
+## Unix
+
+### Installation and Configuration
+
+* **Set Bash on Ubuntu on Windows**
+
+If you already have a Linux environment installed, skip this step. 
+
+If you are a Windows 10 user, the simplest way to get a Linux env running is to install Bach on Ubuntu on Windows. Please follow the [**Set Bash on Ubuntu on Windows**](https://msdn.microsoft.com/en-us/commandline/wsl/about#) page to do the installation and configuration. 
+
+* **Python Installation**
+
+The default TensorFlow programming language is Python. You can follow the instructions on the [Install TensorFlow](https://www.tensorflow.org/install/install_linux) page to install Python3.  
+
+* **TensorFlow Installation**
+
+Please follow the instructions on the [Install TensorFlow](https://www.tensorflow.org/install/install_linux) page to install TensorFlow. Using the Native Pip method (without GPU) is recommended.
+
+* **Py4J Installation**
+
+[Py4J](https://www.py4j.org) is used to bridge the communication between TensorFlow ML engine and InterPSS Power System Model service. Use the following command to install Py4J to your Python env on Linux:
+
+```      
+sudo pip install py4j
+```
+
+## Run the Sample Case
+
+* **Start InterPSS Power System Model Service**
+
+(See Windows:Start InterPSS Power System Model Service)
 
 * **Run TensorFlow ML Case on Unix**
 
