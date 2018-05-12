@@ -54,14 +54,7 @@ Starting Py4J org.interpss.service.AclfPyGateway ...
 Make sure that your PyDev configuration is set correctly, and updated to point to the lasted Python installation. In Eclipse, right-click a Python sample file, for example, predict_voltage.py, and select Run As -> Python Run to run the ML sample cases.
 
 
-
-
-
-
-
-
-
-## Unix
+## Linux
 
 ### Installation and Configuration
 
