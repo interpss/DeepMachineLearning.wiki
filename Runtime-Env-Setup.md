@@ -1,3 +1,5 @@
+When Google's TensorFlow was first released, Linux was the only platform supported. Lately, Windows support has been added and becomes quite stable. Therefore, we recommend using Windows for your research and Linux for production usage.
+
 ## Windows
 
 ### Installation and Configuration
