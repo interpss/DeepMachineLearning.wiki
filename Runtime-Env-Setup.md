@@ -8,23 +8,24 @@ A guide to installing TensorFLow on Windows can be found at: [人工智能课开
 
 Windows TensorFlow installation main steps:
 
- - Install Python3 
+ - **Install Python3** 
 
 Download and install the 64-bit version from www.python.org. Also, you may need to update your Eclipse PyDev setup to point your Python Interpreter to the new Python installation.
 
- - Install Python Tools
+ - **Install Python Package**
 ```       
         pip3 install matplotlib
         pip3 install scipy
         pip3 install sklearn
 ```
- - Install tensorflow 
+ - **Install tensorflow** 
 ```
         pip3 install --upgrade tensorflow
 ```
- - If necessary, install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+ - **Install Visual C++ Redistributable** 
+If necessary, install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 
- - Install Py4J
+ - **Install Py4J Python Package**
 ``` 
        pip3 install --upgrade py4j
 ``` 
