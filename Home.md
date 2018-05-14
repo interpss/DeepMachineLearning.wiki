@@ -4,3 +4,6 @@ The purpose of this project is to explore the application of Deep Learning to po
 
 * YouTube
   * [Get started with TensorFlow's High-Level APIs (Google I/O '18)](https://www.youtube.com/watch?v=tjsHSIG8I08)
+
+* Book
+  * [Deep Learning with Python](http://www.deeplearningitalia.com/wp-content/uploads/2017/12/Dropbox_Chollet.pdf) F. Collet
