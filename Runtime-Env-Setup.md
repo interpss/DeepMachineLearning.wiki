@@ -65,7 +65,11 @@ Make sure that your PyDev configuration is set correctly, and updated to point t
 
 If you already have a Linux environment installed, skip this step. 
 
-If you are a Windows 10 user, the simplest way to get a Linux env running is to install Bach on Ubuntu on Windows. Please follow the [**Set Bash on Ubuntu on Windows**](https://msdn.microsoft.com/en-us/commandline/wsl/about#) page to do the installation and configuration. 
+If you are a Windows 10 user, the simplest way to get a Linux env running is to install Bach on Ubuntu on Windows. Please follow the [**Set Bash on Ubuntu on Windows**](https://msdn.microsoft.com/en-us/commandline/wsl/about#) page to do the installation and configuration. Also, you can use the following cmd to check your Ubuntu version. Make sure the version is 16.04 and above.
+
+```      
+lsb_release -a
+```
 
 * **Python Installation**
 
