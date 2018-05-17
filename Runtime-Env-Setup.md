@@ -4,7 +4,7 @@ When Google's TensorFlow was first released, Linux was the only platform support
 
 ### Installation and Configuration
 
-A guide to installing TensorFLow on Windows can be found at: [人工智能课开发环境部署指南](http://270a3b6f.wiz03.com/share/s/0D2zJL0M2k8q2-NcAH2dkkxz3EhqsF2p-At42FX-nL3XsAdl)
+A guide to installing TensorFLow on Windows can be found at: [人工智能课开发环境部署指南](https://github.com/interpss/DeepMachineLearning/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%AF%BE%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2)
 
 Windows TensorFlow installation main steps:
 
