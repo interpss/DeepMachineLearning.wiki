@@ -8,6 +8,7 @@
 * Load NN Model sample [ModelPredictTest.java](https://github.com/interpss/DeepMachineLearning/blob/master/ipss.dml/src/test/predict/ModelPredictTest.java)
 
   * Set Env to run TensorFlow in JVM
+(Donghao update)
   * ...
 
 ## Training Data Generator 
