@@ -1,7 +1,18 @@
 When Google's TensorFlow was first released, Linux was the only platform supported. Lately, Windows support has been added and becomes quite stable. Therefore, we recommend using Windows for your research and Linux for production usage.
 
 ## Windows
+### Upgrade
+To check the current TensorFlow version:
+``` 
+    c:>python
+    >>> import tensorflow as tf
+    >>> print(tf.__version__)
+``` 
 
+To upgrade TensorFlow to the latest version:
+```
+        pip3 install --upgrade tensorflow
+```
 ### Installation and Configuration
 
 A guide to installing TensorFLow on Windows can be found at: [人工智能课开发环境部署指南](https://github.com/interpss/DeepMachineLearning/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%AF%BE%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2)
